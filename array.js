@@ -1,3 +1,7 @@
+// Q1.
+
+// ----------------------------------------------------------------------------------------------------
+
 // 1.Write a function to reverse an array in place.
 const array01 = [12, 87, 92, 68, 43];
 console.log(array01.reverse());
