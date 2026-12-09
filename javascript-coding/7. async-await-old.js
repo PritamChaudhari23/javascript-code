@@ -23,21 +23,6 @@ const sendDataToServer = async () => {
 };
 
 /* ------------------------------------------------------------------------------------------------------ */
-const promiseExample = () => {
-  return new Promise((resolve, reject) => {
-    console.log("Fetching data....");
-    setTimeout(() => {
-      const isSuccess = Math.random() > 0.5; // 50% chance
-      if (isSuccess) {
-        resolve({ id: 101, name: "John Doe" });
-      } else {
-        reject(new Error("Request failed"));
-      }
-    }, 2000);
-  });
-};
-
-/* ------------------------------------------------------------------------------------------------------ */
 const makeAJAXRequest = async () => {
   try {
     const data = await $.ajax({ type: "GET", url: POSTS_API });
