@@ -7,6 +7,7 @@ function findDuplicates(arr) {
   return [...duplicates];
 }
 console.log(findDuplicates(original));
+
 // ---------------------------------------------------------------------------------------------------
 // 4. Find minimum and maximum from an array
 const arr = [3, 5, 1, 8, 2];
@@ -42,6 +43,7 @@ function flattenArray(arr) {
   });
   return result;
 }
+
 // ---------------------------------------------------------------------------------------------------
 // 12. Find second highest element in array
 function secondHighest(arr) {
@@ -67,4 +69,5 @@ function secondHighest(arr) {
 }
 
 console.log(secondHighest([10, 5, 8, 20, 15]));
+
 // ---------------------------------------------------------------------------------------------------
