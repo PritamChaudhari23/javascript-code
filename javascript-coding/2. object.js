@@ -1,4 +1,4 @@
-// 1. Flatten a nested object
+// Q19. Flatten a nested object
 const userProfile = {
   id: 101,
   name: "Alex",
@@ -61,7 +61,7 @@ const flattened = flattenObject(userProfile);
 console.log(flattened);
 
 // ---------------------------------------------------------------------------------------------------
-// 2. Deep clone a nested object
+// Q20. Deep clone a nested object
 function deepClone(obj) {
   if (obj === null || typeof obj !== "object") {
     return obj;
@@ -85,7 +85,7 @@ function deepClone(obj) {
 const clone = deepClone(userProfile);
 
 // ---------------------------------------------------------------------------------------------------
-// 3. How to clone an object.
+// Q21. How to clone an object.
 const shallowCloneUser = { ...userProfile };
 console.log(shallowCloneUser);
 
@@ -110,7 +110,7 @@ console.log(product.specs.ram);
 console.log(deepCloneProduct.specs.ram);
 
 // ---------------------------------------------------------------------------------------------------
-// 4. How to merge two objects.
+// Q22. How to merge two objects.
 const userSettings = {
   theme: "dark",
   notifications: true,
@@ -124,7 +124,7 @@ const mergedObj = Object.assign({}, userProfile, userSettings);
 console.log(mergedObj);
 
 // ---------------------------------------------------------------------------------------------------
-// 5. How would you check if a key exists in an object?
+// Q23. How would you check if a key exists in an object?
 console.log("name" in userProfile);
 console.log("address" in userProfile);
 
@@ -132,14 +132,14 @@ console.log(userProfile.hasOwnProperty("name"));
 console.log(userProfile.hasOwnProperty("address"));
 
 // ---------------------------------------------------------------------------------------------------
-// 6. Get all keys, values, and entries of an object
+// Q24. Get all keys, values, and entries of an object
 const keys = Object.keys(userProfile);
 const values = Object.values(userProfile);
 const entries = Object.entries(userProfile);
 console.log(keys, values, entries);
 
 // ---------------------------------------------------------------------------------------------------
-// 7. How would you iterate through all values of an object?
+// Q25. How would you iterate through all values of an object?
 Object.values(userProfile).forEach((value) => {
   console.log(value);
 });
@@ -157,7 +157,7 @@ for (let value of Object.values(userProfile)) {
 }
 
 // ---------------------------------------------------------------------------------------------------
-// 8. How would you compare two objects for equality (including nested properties)?
+// Q26. How would you compare two objects for equality (including nested properties)?
 function deepEqual(obj1, obj2) {
   if (obj1 === obj2) return true;
   if (
@@ -212,7 +212,7 @@ console.log(deepEqual(obj1, obj2)); // true
 console.log(deepEqual(obj1, obj2));
 
 // ---------------------------------------------------------------------------------------------------
-// 9. How to merge two arrays of objects based on a common key.
+// Q27. How to merge two arrays of objects based on a common key.
 const array1 = [
   { id: 1, name: "Alice", age: 25 },
   { id: 2, name: "Bob", age: 30 },
@@ -232,7 +232,7 @@ const merged = array1.map((item1) => {
 console.log(merged);
 
 // ---------------------------------------------------------------------------------------------------
-// 10. How would you find the property with the highest value in an object?
+// Q28. How would you find the property with the highest value in an object?
 const obj = { a: 10, b: 50, c: 30 };
 const maxKey = Object.keys(obj).reduce((a, b) => (obj[a] > obj[b] ? a : b));
 console.log(maxKey);

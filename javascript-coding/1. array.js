@@ -1,4 +1,4 @@
-// 1. Find duplicate items from an array
+// Q1. Find duplicate items from an array
 const original = [21, 3, 4, 56, 4, 16, 21, 43];
 function findDuplicates(arr) {
   const seen = new Set();
@@ -9,7 +9,7 @@ function findDuplicates(arr) {
 console.log(findDuplicates(original));
 
 // ---------------------------------------------------------------------------------------------------
-// 2. Find minimum and maximum from an array
+// Q2. Find minimum and maximum from an array
 const arr = [3, 5, 1, 8, 2];
 function findMinMax(arr) {
   let min = arr[0];
@@ -28,7 +28,7 @@ function findMinMax(arr) {
 }
 
 // ---------------------------------------------------------------------------------------------------
-// 3. Flatten a nested array
+// Q3. Flatten a nested array
 const nestedArray = [1, [2, 3], [4, [5, 6]]];
 console.log(nestedArray.flat(2));
 
@@ -45,7 +45,7 @@ function flattenArray(arr) {
 }
 
 // ---------------------------------------------------------------------------------------------------
-// 4. Find second highest element in array
+// Q4. Find second highest element in array
 function secondHighest(arr) {
   if (arr.length < 2) {
     return null;
@@ -71,7 +71,7 @@ function secondHighest(arr) {
 console.log(secondHighest([10, 5, 8, 20, 15]));
 
 // ---------------------------------------------------------------------------------------------------
-// 5. How do you merge two arrays?
+// Q5. How do you merge two arrays?
 const array401 = [12, 87, 92];
 const array402 = [68, 43, 32];
 
@@ -82,7 +82,7 @@ const mergedArray = [...array401, ...array402];
 console.log(mergedArray);
 
 // ---------------------------------------------------------------------------------------------------
-// 6. Write a function to find the intersection and difference of two arrays.
+// Q6. Write a function to find the intersection and difference of two arrays.
 const array501 = [12, 87, 92, 68, 43];
 const array502 = [68, 43, 92, 100];
 
@@ -93,7 +93,7 @@ console.log(commonElements);
 console.log(differentElements);
 
 // ---------------------------------------------------------------------------------------------------
-// 7. How would you find the average of all numbers in an array?
+// Q7. How would you find the average of all numbers in an array?
 function calculateAverage(arr) {
   if (arr.length === 0) {
     return 0;
@@ -111,7 +111,7 @@ const average = calculateAverage(array31);
 console.log(average);
 
 // ---------------------------------------------------------------------------------------------------
-// 8. How would you sort an array of objects by a property?
+// Q8. How would you sort an array of objects by a property?
 const array37 = [
   { name: "Alice", age: 25 },
   { name: "Bob", age: 30 },
@@ -122,14 +122,14 @@ const sortedUsers = array37.sort((a, b) => a.age - b.age); // Sort by age
 console.log(sortedUsers);
 
 // ---------------------------------------------------------------------------------------------------
-// 9. Write a program that sorts an array of numbers.
+// Q9. Write a program that sorts an array of numbers.
 const array08 = [23, 87, 42, 12, 95];
 
 console.log(array08.sort()); // Ascending
 console.log(array08.sort((a, b) => b - a)); // Descending
 
 // ---------------------------------------------------------------------------------------------------
-// 10. Use `.filter()` to return only even numbers from an array.
+// Q10. Use `.filter()` to return only even numbers from an array.
 const array19 = [12, 37, 3, 56, 79, 34, 26];
 console.log(array19.filter((ele) => ele % 2 === 0));
 
@@ -210,7 +210,7 @@ const users = [
 console.log(users);
 
 // ---------------------------------------------------------------------------------------------------
-// 1. Find the user with the highest age.
+// Q11. Find the user with the highest age.
 const userWithHighestAge = users.reduce(
   (oldest, user) => (user.age > oldest.age ? user : oldest),
   users[0],
@@ -218,17 +218,17 @@ const userWithHighestAge = users.reduce(
 console.log(userWithHighestAge);
 
 // ---------------------------------------------------------------------------------------------------
-// 2. Get the average age of all users.
+// Q12. Get the average age of all users.
 const averageAge =
   users.reduce((sum, user) => sum + user.age, 0) / users.length;
 console.log(averageAge);
 // ---------------------------------------------------------------------------------------------------
-// 3. Sort the users by their name alphabetically.
+// Q13. Sort the users by their name alphabetically.
 const sortedByName = [...users].sort((a, b) => a.name.localeCompare(b.name));
 console.log(sortedByName);
 
 // ---------------------------------------------------------------------------------------------------
-// 4. Remove a user by their ID (e.g., ID 5).
+// Q14. Remove a user by their ID (e.g., ID 5).
 const removeUserById = (id) => {
   const index = users.findIndex((user) => user.id === id);
   if (index !== -1) users.splice(index, 1);
@@ -237,24 +237,24 @@ removeUserById(5);
 console.log(users);
 
 // ---------------------------------------------------------------------------------------------------
-// 5. Get a list of inactive users' names.
+// Q15. Get a list of inactive users' names.
 const inactiveUserNames = users
   .filter((user) => !user.isActive)
   .map((user) => user.name);
 console.log(inactiveUserNames);
 
 // ---------------------------------------------------------------------------------------------------
-// 6. Find the user with the given email address.
+// Q16. Find the user with the given email address.
 const findUserByEmail = (email) => users.find((user) => user.email === email);
 console.log(findUserByEmail("bob@example.com"));
 
 // ---------------------------------------------------------------------------------------------------
-// 7. Check if there are any users above a certain age (e.g., 35).
+// Q17. Check if there are any users above a certain age (e.g., 35).
 const hasUsersAbove35 = users.some((user) => user.age > 35);
 console.log(hasUsersAbove35);
 
 // ---------------------------------------------------------------------------------------------------
-// 8. Check if all users are active.
+// Q18. Check if all users are active.
 const allUsersActive = users.every((user) => user.isActive);
 console.log(allUsersActive);
 
