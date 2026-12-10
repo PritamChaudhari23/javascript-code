@@ -1,4 +1,4 @@
-// 3. Find duplicate items from an array
+// 1. Find duplicate items from an array
 const original = [21, 3, 4, 56, 4, 16, 21, 43];
 function findDuplicates(arr) {
   const seen = new Set();
@@ -9,7 +9,7 @@ function findDuplicates(arr) {
 console.log(findDuplicates(original));
 
 // ---------------------------------------------------------------------------------------------------
-// 4. Find minimum and maximum from an array
+// 2. Find minimum and maximum from an array
 const arr = [3, 5, 1, 8, 2];
 function findMinMax(arr) {
   let min = arr[0];
@@ -28,7 +28,7 @@ function findMinMax(arr) {
 }
 
 // ---------------------------------------------------------------------------------------------------
-// 5. Flatten a nested array
+// 3. Flatten a nested array
 const nestedArray = [1, [2, 3], [4, [5, 6]]];
 console.log(nestedArray.flat(2));
 
@@ -45,7 +45,7 @@ function flattenArray(arr) {
 }
 
 // ---------------------------------------------------------------------------------------------------
-// 12. Find second highest element in array
+// 4. Find second highest element in array
 function secondHighest(arr) {
   if (arr.length < 2) {
     return null;
