@@ -1,4 +1,4 @@
-// 8. Check if a number is prime
+// Q64: Check if a number is prime
 function checkPrime(number) {
   if (number <= 1) {
     return false;
@@ -13,7 +13,7 @@ function checkPrime(number) {
   return true;
 }
 // ---------------------------------------------------------------------------------------------------
-// 9. Add all the digits of a given number
+// Q65: Add all the digits of a given number
 function sumOfDigits(num) {
   let sum = 0;
   while (num) {
@@ -23,7 +23,7 @@ function sumOfDigits(num) {
   return sum;
 }
 // ---------------------------------------------------------------------------------------------------
-// 10. Fibonacci upto N terms
+// Q66: Fibonacci upto N terms
 function fibonacciUpTo(limit) {
   let a = 0,
     b = 1;
@@ -35,7 +35,7 @@ function fibonacciUpTo(limit) {
   }
 }
 // ---------------------------------------------------------------------------------------------------
-// 11. Sum of all even digits in a number
+// Q67: Sum of all even digits in a number
 function addEven(num) {
   let evenSum = 0;
   while (num > 0) {

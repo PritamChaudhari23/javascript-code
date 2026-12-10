@@ -3,6 +3,7 @@ const COMMENTS_API = "https://jsonplaceholder.typicode.com/comments";
 const USERS_API = "https://jsonplaceholder.typicode.com/users";
 
 /* ------------------------------------------------------------------------------------------------------ */
+// Q56
 const makeRequestToServer = async (url) => {
   try {
     const response = await fetch(url);
@@ -17,6 +18,7 @@ const makeRequestToServer = async (url) => {
 };
 
 /* ------------------------------------------------------------------------------------------------------ */
+// Q57
 const makeRequestToServerChain = () => {
   return fetch(POSTS_API)
     .then((response) => {
@@ -36,6 +38,7 @@ const makeRequestToServerChain = () => {
 };
 
 /* ------------------------------------------------------------------------------------------------------ */
+// Q58
 const promiseExample = () => {
   return new Promise((resolve, reject) => {
     console.log("Fetching data....");
@@ -51,6 +54,7 @@ const promiseExample = () => {
 };
 
 /* ------------------------------------------------------------------------------------------------------ */
+// Q59
 const loadDashboard = async () => {
   const [posts, users, comments] = await Promise.all([
     makeRequestToServer(POSTS_API),

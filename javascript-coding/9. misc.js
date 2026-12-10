@@ -1,4 +1,4 @@
-// 13. Closure
+// Q63: Closure
 function outer() {
   let count = 0;
   return function inner() {
@@ -11,4 +11,5 @@ const counter = outer();
 counter();
 counter();
 counter();
+
 // ---------------------------------------------------------------------------------------------------

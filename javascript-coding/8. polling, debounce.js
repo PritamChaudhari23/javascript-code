@@ -1,4 +1,4 @@
-// Polling with setInterval,clearInterval and fetch API
+// Q60: Polling with setInterval,clearInterval and fetch API
 const makeRequestToServer = async () => {
   const response = await fetch("https://dummyjson.com/products");
   const data = await response.json();
@@ -27,6 +27,7 @@ const pollingRequest = async (limit) => {
 pollingRequest(5);
 
 // ---------------------------------------------------------------------------------------------------
+// Q61: Debounce function
 function debounce(fn, delay) {
   let timer;
 
@@ -49,6 +50,7 @@ search();
 search();
 
 // ---------------------------------------------------------------------------------------------------
+// Q62: Throttle function
 function throttle(fn, delay) {
   let lastCall = 0;
 

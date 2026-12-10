@@ -1,3 +1,5 @@
+// Q49
+
 console.log(1); // synchronous code
 
 setTimeout(() => {
@@ -13,7 +15,7 @@ console.log(4); // synchronous code
 // Output order: 1, 4, 3, 2
 
 //----------------------------------------------------------------------------------------
-
+// Q50
 console.log("1");
 
 setTimeout(() => {
@@ -40,6 +42,7 @@ console.log("9");
 // Output order: 1, 7, 9, 3, 6, 8, 5, 2, 4
 
 //----------------------------------------------------------------------------------------
+// Q51
 console.log("1. Start");
 
 async function fetchData() {
@@ -61,6 +64,7 @@ console.log("6. Finished");
 // Output order: 1. Start, 2. Inside async function, 3. End, 6. Finished, 4. After await, 5. Another microtask
 
 //----------------------------------------------------------------------------------------
+// Q52
 console.log("Start");
 
 async function first() {
@@ -81,6 +85,7 @@ console.log("End");
 // Output order: Start, First started, Second started, End, Second completed, First completed
 
 //----------------------------------------------------------------------------------------
+// Q53
 // CALL STACK:
 console.log("Global start");
 
@@ -106,7 +111,7 @@ console.log("Global end");
 
 // Output order: Global start, First start, Second start, Third, Second end, First end, Global end
 //----------------------------------------------------------------------------------------
-
+// Q54
 console.log("A");
 
 setTimeout(() => console.log("B"), 0);
@@ -127,7 +132,7 @@ console.log("G");
 
 // Output order: A, E, G, C, F, D, B
 //----------------------------------------------------------------------------------------
-
+// Q55
 (function () {
   console.log(1);
 
