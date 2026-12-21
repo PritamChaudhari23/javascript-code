@@ -147,10 +147,6 @@ footer {
             "footer";
     }
 
-    header nav {
-        display: none;
-    }
-
     aside {
         padding: 10px;
     }
