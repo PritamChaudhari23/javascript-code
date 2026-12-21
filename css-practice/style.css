@@ -16,7 +16,7 @@ body {
         "header header"
         "sidebar main"
         "footer footer";
-    min-height: 100vh;
+    height: 100vh;
 }
 
 /* Header styling */
@@ -78,13 +78,19 @@ main {
     grid-area: main;
     background-color: beige;
     padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    overflow-y: auto;
 }
 
 .card {
+    width: 48%;
+    min-height: 250px;
     padding: 20px;
+    margin-bottom: 20px;
     background-color: white;
     border-radius: 8px;
-    min-height: 250px;
 }
 
 .card p {
@@ -120,3 +126,37 @@ footer {
 }
 
 /* Media Queries */
+@media (max-width: 768px) {
+    .layout {
+        grid-template-columns: 150px 1fr;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .layout {
+        grid-template-columns: 1fr;
+        grid-template-rows: 60px auto 1fr 50px;
+        grid-template-areas:
+            "header"
+            "sidebar"
+            "main"
+            "footer";
+    }
+
+    header nav {
+        display: none;
+    }
+
+    aside {
+        padding: 10px;
+    }
+
+    .sidebar p {
+        display: inline-block;
+        margin: 5px 10px;
+    }
+}
