@@ -1,84 +1,131 @@
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  font-family: Arial, sans-serif;
+    font-family: Arial, sans-serif;
 }
 
 .layout {
-  display: grid;
-  grid-template-columns: 200px 1fr;
-  grid-template-rows: 60px 1fr 50px;
-  grid-template-areas:
-    "header header"
-    "sidebar main"
-    "footer footer";
-  min-height: 100vh;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 60px 1fr 50px;
+    grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer";
+    min-height: 100vh;
 }
 
-header { 
-    grid-area: header; 
-    background-color:cornflowerblue; 
-    color:white; 
+/* Header styling */
+header {
+    grid-area: header;
+    background-color: cornflowerblue;
+    color: white;
     padding: 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-}
-
-aside { 
-    grid-area: sidebar; 
-    background-color:tomato;
-    color:white; 
-    padding: 20px; 
-}
-
-main { 
-    grid-area: main;
-    background-color: beige;
-}
-
-footer { 
-    grid-area: footer; 
-    background-color:cornflowerblue; 
-    color:white; 
-    padding: 20px; 
-    display: flex; 
-    justify-content: center; 
-    align-items: center; 
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 
 .avatar-container {
-  position: relative;
-  width: 40px;
-  height: 40px;
+    position: relative;
+    width: 40px;
+    height: 40px;
 }
 
 .avatar {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  background: lightblue;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-weight: bold;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
 }
 
 .online-dot {
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 12px;
-  height: 12px;
-  background-color: green;
-  border-radius: 50%;
-  border: 2px solid white;
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 12px;
+    height: 12px;
+    background-color: green;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+/* Sidebar styling */
+aside {
+    grid-area: sidebar;
+    background-color: tomato;
+    color: white;
+    padding: 20px;
 }
 
 .sidebar p {
-  margin-top: 15px;
+    margin-top: 15px;
 }
+
+/* Main content styling */
+main {
+    grid-area: main;
+    background-color: beige;
+    padding: 20px;
+    /* display: flex;
+    flex-wrap: wrap;
+    gap: 20px; */
+}
+
+/* .cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+} */
+
+.card {
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    min-height: 250px;
+}
+
+.card p {
+    color: black;
+}
+
+/* Individual card styling */
+.activity {
+    background-color: lightblue;
+}
+
+.reports {
+    background-color: lightcoral;
+}
+
+.projects {
+    background-color: lightgreen;
+}
+
+.performance {
+    background-color: lightpink;
+}
+
+/* Footer styling */
+footer {
+    grid-area: footer;
+    background-color: cornflowerblue;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Media Queries */
