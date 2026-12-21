@@ -78,16 +78,7 @@ main {
     grid-area: main;
     background-color: beige;
     padding: 20px;
-    /* display: flex;
-    flex-wrap: wrap;
-    gap: 20px; */
 }
-
-/* .cards {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-} */
 
 .card {
     padding: 20px;
