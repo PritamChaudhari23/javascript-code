@@ -12,12 +12,14 @@
 
     <div class="layout">
         <header>
-            <h1>ACMECORP</h1>
+            <h2>ACMECORP</h2>
 
             <nav>
-                <a href="#">Home</a> |
-                <a href="#">About</a> |
-                <a href="#">Contact</a>
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="#">Home</a></li>
+                    <li><a class="nav-link" href="#">About</a></li>
+                    <li><a class="nav-link" href="#">Contact</a></li>
+                </ul>
             </nav>
 
             <div class="avatar-container">
@@ -27,32 +29,34 @@
 
         </header>
 
-        <aside class="sidebar">
-            <div class="sidebar-content">
-                <p>Dashboard</p>
-                <p>My Profile</p>
-                <p>Settings</p>
-            </div>
+        <aside>
+            <nav class="sidebar-content">
+                <ul class="sidebar-list">
+                    <li><a class="sidebar-link" href="#">Dashboard</a></li>
+                    <li><a class="sidebar-link" href="#">My Profile</a></li>
+                    <li><a class="sidebar-link" href="#">Settings</a></li>
+                </ul>
+            </nav>
         </aside>
 
         <main>
-            <section class="card activity">
+            <section class="card card--activity">
                 <h3>Activities</h3>
             </section>
 
-            <section class="card reports">
+            <section class="card card--reports">
                 <h3>Reports</h3>
             </section>
 
-            <section class="card projects">
+            <section class="card card--projects">
                 <h3>Projects</h3>
             </section>
 
-            <section class="card performance">
+            <section class="card card--performance">
                 <h3>Performance</h3>
             </section>
 
-            <section class="card analytics">
+            <section class="card card--analytics">
                 <h3>Analytics</h3>
             </section>
         </main>
