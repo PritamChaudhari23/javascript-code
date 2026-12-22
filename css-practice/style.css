@@ -16,7 +16,7 @@ body {
         "header header"
         "sidebar main"
         "footer footer";
-    height: 100vh;
+    min-height: 100vh;
 }
 
 /* .layout {
@@ -33,7 +33,7 @@ body {
 /* Header styling */
 header {
     grid-area: header;
-    background-color: cornflowerblue;
+    background-color: royalblue;
     color: white;
     padding: 20px;
     display: flex;
@@ -42,6 +42,10 @@ header {
     position: sticky;
     top: 0;
     z-index: 10;
+}
+
+nav a {
+    color: white;
 }
 
 .avatar-container {
@@ -55,6 +59,7 @@ header {
     height: 40px;
     border-radius: 50%;
     background: lightblue;
+    color: black;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -75,9 +80,14 @@ header {
 /* Sidebar styling */
 aside {
     grid-area: sidebar;
-    background-color: tomato;
+    background-color: crimson;
     color: white;
     padding: 20px;
+}
+
+.sidebar-content {
+    position: sticky;
+    top: 80px;
 }
 
 .sidebar p {
@@ -92,19 +102,17 @@ main {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
-    overflow-y: auto;
 }
 
 .card {
-    width: 48%;
+    flex: 1 1 45%;
     min-height: 250px;
     padding: 20px;
-    margin-bottom: 20px;
     background-color: white;
     border-radius: 8px;
 }
 
-.card p {
+.card h3 {
     color: black;
 }
 
@@ -125,10 +133,14 @@ main {
     background-color: lightpink;
 }
 
+.analytics {
+    background-color: lightsalmon;
+}
+
 /* Footer styling */
 footer {
     grid-area: footer;
-    background-color: cornflowerblue;
+    background-color: royalblue;
     color: white;
     padding: 20px;
     display: flex;
@@ -137,13 +149,9 @@ footer {
 }
 
 /* Media Queries */
-@media (max-width: 768px) {
+@media (min-width: 601px) and (max-width: 768px) {
     .layout {
         grid-template-columns: 150px 1fr;
-    }
-
-    .card {
-        width: 100%;
     }
 }
 
@@ -158,8 +166,16 @@ footer {
             "footer";
     }
 
+    .card {
+        flex-basis: 100%;
+    }
+
     aside {
         padding: 10px;
+    }
+
+    .sidebar-content {
+        position: static;
     }
 
     .sidebar p {
